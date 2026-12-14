@@ -4,7 +4,7 @@
 
 I build component libraries and design systems, complex data visualization UIs, and lately **AI-assisted UI tooling**: agent workflows that turn Figma designs into tested React components.
 
-🌐 [romanoff.io](https://romanoff.io) · ✉️ [zelcie@gmail.com](mailto:zelcie@gmail.com)
+🌐 [romanoff.io](https://romanoff.io) · 💼 [LinkedIn](https://www.linkedin.com/in/michaelromanoff/) · ✉️ [zelcie@gmail.com](mailto:zelcie@gmail.com)
 
 ---
 
@@ -24,7 +24,7 @@ I build component libraries and design systems, complex data visualization UIs, 
 | [**context-aware-writing-assistant**](https://github.com/mromanoff/context-aware-writing-assistant) | Real-time writing assistant with mode-aware AI suggestions, readability and tone metrics. WCAG AA, 100+ tests, OpenAI behind a serverless proxy | React 19 · TypeScript · OpenAI · Vercel |
 | [**angular-taskboard**](https://github.com/mromanoff/angular-taskboard) | Kanban task board with drag-and-drop, filtering and an analytics dashboard, built on signals | Angular 21 · Material · Chart.js |
 | [**nextjs-todoist-clone**](https://github.com/mromanoff/nextjs-todoist-clone) | Full-stack Todoist clone with auth, tags, server actions and E2E tests | Next.js 15 · Drizzle · Neon Postgres · Playwright |
-| [**auth-with-github-app**](https://github.com/mromanoff/auth-with-github-app) | Sign-in with a GitHub App ([live demo](https://auth-with-github-app.vercel.app)) | TypeScript · Vercel |
+| [**auth-with-github-app**](https://github.com/mromanoff/auth-with-github-app) | GitHub OAuth sign-in with JWT sessions ([live demo](https://auth-with-github-app.vercel.app)) | Next.js · NextAuth.js v5 · Vercel |
 
 ### 🔭 Currently exploring
 
