@@ -10,11 +10,11 @@ I build component libraries and design systems, complex data visualization UIs, 
 
 ### 🧰 Stack
 
-**Core:** TypeScript · JavaScript · HTML · CSS
-**Frameworks:** Vue 3 / Nuxt · React 19 / Next.js · Angular
-**Tooling:** Vite · Storybook · Vitest · Playwright · Testing Library
-**AI:** OpenAI API · Model Context Protocol (MCP) · Claude Code agent workflows
-**Also:** Node.js · GraphQL / Apollo · Postgres · Electron · Vercel
+- **Core:** TypeScript · JavaScript · HTML · CSS
+- **Frameworks:** Vue 3 / Nuxt · React 19 / Next.js · Angular
+- **Tooling:** Vite · Storybook · Vitest · Playwright · Testing Library
+- **AI:** OpenAI API · Model Context Protocol (MCP) · Claude Code agent workflows
+- **Also:** Node.js · GraphQL / Apollo · Postgres · Electron · Vercel
 
 ### 🚀 Featured projects
 
